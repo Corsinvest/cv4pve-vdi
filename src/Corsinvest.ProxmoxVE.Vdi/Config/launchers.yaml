@@ -11,7 +11,7 @@ launchers:
       target: "TERMSRV/{ip}"
     documentation-url: "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mstsc"
     executable: "mstsc.exe"
-    arguments: "/v:{ip}{?::{port}} {extraArgs}"
+    arguments: "/v:{ip}{?:{port}} {extraArgs}"
     extra-args: ""
     icon: rdp
 
@@ -23,7 +23,7 @@ launchers:
     supports-credentials: true
     documentation-url: "https://github.com/FreeRDP/FreeRDP/wiki/CommandLineInterface"
     executable: "xfreerdp.exe"
-    arguments: "/v:{ip}{?::{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
+    arguments: "/v:{ip}{?:{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
     extra-args: ""
     icon: rdp
 
@@ -34,7 +34,7 @@ launchers:
     supports-credentials: true
     documentation-url: "https://github.com/FreeRDP/FreeRDP/wiki/CommandLineInterface"
     executable: "xfreerdp"
-    arguments: "/v:{ip}{?::{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
+    arguments: "/v:{ip}{?:{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
     extra-args: ""
     icon: rdp
 
@@ -45,7 +45,7 @@ launchers:
     supports-credentials: true
     documentation-url: "https://github.com/FreeRDP/FreeRDP/wiki/CommandLineInterface"
     executable: "xfreerdp"
-    arguments: "/v:{ip}{?::{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
+    arguments: "/v:{ip}{?:{port}} /cert:ignore {?/u:{username}} {?/p:{password}} {extraArgs}"
     extra-args: ""
     icon: rdp
 

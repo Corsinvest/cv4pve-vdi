@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- The **RDP (mstsc)** and **RDP (xFreeRDP)** launchers passed a double colon between the address and a port other than 3389 (`/v:192.168.1.100::53389`), so the connection failed: the address is now `/v:192.168.1.100:53389`. A launcher copied into a user override file keeps the old template and needs the same fix, `{?:{port}}` instead of `{?::{port}}` (#81, thanks @bigstarhan)
+
 ## [1.8.0] - 2026-10-01
 
 ### Added
