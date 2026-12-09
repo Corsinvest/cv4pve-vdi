@@ -22,6 +22,7 @@
   <ItemGroup>
     <AvaloniaResource Include="..\..\icon.ico" Link="icon.ico" />
     <EmbeddedResource Include="Config\launchers.yaml" />
+    <InternalsVisibleTo Include="Corsinvest.ProxmoxVE.Vdi.Tests" />
   </ItemGroup>
 
   <ItemGroup>

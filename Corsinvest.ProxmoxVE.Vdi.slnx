@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="src/Corsinvest.ProxmoxVE.Vdi/Corsinvest.ProxmoxVE.Vdi.csproj" />
+  <Project Path="src/Corsinvest.ProxmoxVE.Vdi.Tests/Corsinvest.ProxmoxVE.Vdi.Tests.csproj" />
 </Solution>
