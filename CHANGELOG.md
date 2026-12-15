@@ -7,8 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-15
+
 ### Fixed
-- macOS showed the application name as "Avalonia Application" in the menu bar and in Activity Monitor, even inside a bundle whose Info.plist named the app cv4pve-vdi: the application now starts with its name set, so macOS shows cv4pve-vdi (#84)
+- macOS showed the application name as "Avalonia Application" in the menu bar and in Activity Monitor, even inside a bundle whose Info.plist named the app cv4pve-vdi: the application now starts with its name set, so macOS shows cv4pve-vdi (#84, #85, thanks @woodsonl)
 
 ## [1.8.1] - 2026-12-02
 
