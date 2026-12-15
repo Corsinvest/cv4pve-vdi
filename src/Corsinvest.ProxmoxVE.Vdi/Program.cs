@@ -12,6 +12,8 @@ namespace Corsinvest.ProxmoxVE.Vdi;
 
 internal sealed class Program
 {
+    internal static Application CreateApplication() => new Application { Name = "cv4pve-vdi" };
+
     [STAThread]
     public static void Main(string[] args)
     {
@@ -24,7 +26,7 @@ internal sealed class Program
             ShutdownMode = ShutdownMode.OnLastWindowClose
         };
 
-        var builder = AppBuilder.Configure<Application>()
+        var builder = AppBuilder.Configure(() => CreateApplication())
                                 .UsePlatformDetect()
                                 .SetupWithLifetime(lifetime);
 
